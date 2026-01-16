@@ -1,0 +1,7 @@
+{
+  "name": "First edition SEL Harmony: MSC Insights",
+  "description": "A comprehensive Social Emotional Learning (SEL) tracking platform for secondary schools, integrated with Moral, Social, and Cultural (MSC) studies. Features AI-powered sentiment analysis for students and intervention analytics for teachers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
